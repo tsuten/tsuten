@@ -1,12 +1,15 @@
 <!-- <h1 align="center">Hi👋</h1> -->
 
-hello. I'm **tsuten**. I'm interested in creating things in general.  
-like websites, games, extensions/plugins, videos(haven't been active in it in recent years), just name a few.
+Hello. I'm **tsuten**. I'm interested in creating things in general.  
+For example like websites, games, browser extensions, videos(haven't been active in it in recent years), just name a few.
 
-Simple media extracting tool for Twitter / X I'm operating.  
-(not more than just a wrapper tbh)  
+Check this simple media extracting tool for Twitter / X that I'm operating.  
+(not more than just a wrapper honestly)  
 → https://twitdownloader.com
 
-Pay a visit to my personal website if you're interested in me personally.  
+Please visit to my personal website if you're interested in me personally.  
 (currently under development)  
 → https://tsuten.me
+
+My Socials:
+- [ProductHunt](https://www.producthunt.com/@itstsuten)
