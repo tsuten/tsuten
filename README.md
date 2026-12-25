@@ -7,7 +7,7 @@ Check this simple media extracting tool for Twitter / X that I'm operating.
 (not more than just a wrapper honestly)  
 → https://twitdownloader.com
 
-Please visit to my personal website if you're interested in me personally.  
+Please visit my personal website if you're interested in me personally.  
 (currently under development)  
 → https://tsuten.me
 
